@@ -1,0 +1,6 @@
+/user-reboot
+*.o
+*.a
+*.so
+*.d
+/build/
